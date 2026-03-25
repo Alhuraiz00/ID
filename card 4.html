@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Midocean University - CR80 Student ID</title>
+    <style>
+        :root {
+            --mido-black: #0f0f0f;
+            --mido-blue: #00aeef;
+            --text-dark: #1a1a1a;
+            --label-grey: #8e8e93;
+            /* مقاسات CR80 المعيارية */
+            --card-width: 85.6mm;
+            --card-height: 53.98mm;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f2;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            -webkit-print-color-adjust: exact;
+        }
+
+        /* حاوية البطاقة بمقاس CR80 */
+        .id-card {
+            width: var(--card-width);
+            height: var(--card-height);
+            background-color: white;
+            border-radius: 3.18mm; /* انحناء الزوايا المعياري للبطاقات */
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            border: 0.2mm solid #ddd;
+        }
+
+        /* الهيدر الأسود العلوي */
+        .header {
+            background-color: var(--mido-black);
+            height: 25%;
+            display: flex;
+            align-items: center;
+            padding: 0 4mm;
+            border-bottom: 0.8mm solid var(--mido-blue);
+        }
+
+        .logo-img {
+            height: 6mm;
+        }
+
+        .header-divider {
+            width: 0.3mm;
+            height: 4mm;
+            background-color: #444;
+            margin: 0 3mm;
+        }
+
+        .header-title {
+            color: white;
+            font-size: 7pt;
+            letter-spacing: 1.2pt;
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+
+        .main-content {
+            display: flex;
+            padding: 3mm 4mm;
+            flex-grow: 1;
+        }
+
+        /* صورة الطالب */
+        .profile-area {
+            flex: 0 0 18mm;
+        }
+
+        .profile-img {
+            width: 17mm;
+            height: 21mm;
+            border: 0.1mm solid #eee;
+            border-radius: 1mm;
+            object-fit: cover;
+        }
+
+        /* منطقة البيانات */
+        .details-area {
+            flex-grow: 1;
+            padding-left: 4mm;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .tag {
+            font-size: 5pt;
+            color: var(--mido-blue);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5pt;
+            margin-bottom: 1mm;
+            display: block;
+        }
+
+        .student-name {
+            font-size: 11.5pt;
+            font-weight: 900;
+            color: var(--text-dark);
+            margin: 0 0 2.5mm 0;
+            text-transform: uppercase;
+            line-height: 1;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2mm 3mm;
+        }
+
+        .info-item label {
+            display: block;
+            font-size: 4.5pt;
+            color: var(--label-grey);
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 0.3mm;
+        }
+
+        .info-item span {
+            font-size: 6.5pt;
+            font-weight: 700;
+            color: #333;
+            display: block;
+        }
+
+        .full-row {
+            grid-column: span 2;
+        }
+
+        /* الفوتر السفلي */
+        .footer {
+            height: 12%;
+            background-color: #fcfcfc;
+            border-top: 0.1mm solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 4mm;
+        }
+
+        .security-code {
+            font-size: 5.5pt;
+            color: #ccc;
+            letter-spacing: 1pt;
+            font-family: 'Courier New', monospace;
+        }
+
+        .academic-year {
+            font-size: 5pt;
+            font-weight: 700;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="id-card">
+        <!-- الهيدر كما في الصورة -->
+        <div class="header">
+            <img src="https://midocean.edu.km/wp-content/uploads/2023/05/%D9%84%D9%88%D8%AC%D9%88-%D9%85%D9%8A%D8%AF%D8%A7%D9%94%D9%88%D8%B4%D9%86-%D8%B9%D8%B1%D8%A8%D9%8A-01-e1718060761823.png" class="logo-img" alt="Midocean Logo">
+            <div class="header-divider"></div>
+            <div class="header-title">Student ID Card</div>
+        </div>
+
+        <div class="main-content">
+            <!-- صورة الطالب -->
+            <div class="profile-area">
+                <img src="https://lh3.googleusercontent.com/a/ACg8ocKh48HuzjB1sRA0c-BI9AQO4HGSisFFh3aDz61TNynGg8KcRtnG=s317-c-no" 
+                     class="profile-img" alt="Alaa Ali">
+            </div>
+
+            <!-- بيانات الطالب -->
+            <div class="details-area">
+                <span class="tag">Postgraduate • Master</span>
+                <h2 class="student-name">ALAA ALI ALHURAIZ</h2>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <label>College</label>
+                        <span>College of Management</span>
+                    </div>
+                    <div class="info-item">
+                        <label>Date of Birth</label>
+                        <span>08-02-1981</span>
+                    </div>
+                    <div class="info-item full-row">
+                        <label>Academic Program</label>
+                        <span>Master of Project Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- الفوتر -->
+        <div class="footer">
+            <div class="security-code">MDCN-242000440-MPM</div>
+            <div class="academic-year">ACADEMIC YEAR: 2025/2026</div>
+        </div>
+    </div>
+
+</body>
+</html>
